@@ -1,0 +1,2 @@
+public record Endereco( ) {
+}
